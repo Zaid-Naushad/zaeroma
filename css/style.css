@@ -86,7 +86,7 @@ button, input, select, textarea { font: inherit; }
   letter-spacing:.22em; 
 } */
 .brand img {
-  width: 175px;
+  width: 75px;
   max-height: 52px;
   object-fit: contain;
   flex-shrink: 0;
